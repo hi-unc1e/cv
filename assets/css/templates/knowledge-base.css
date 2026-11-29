@@ -509,6 +509,12 @@
   background: rgba(160, 72, 62, 0.2);
 }
 
+:root[data-theme="dark"] .post-content strong code {
+  color: #1f2430;
+  background: rgba(31, 36, 48, 0.14);
+  border-color: rgba(31, 36, 48, 0.25);
+}
+
 :root[data-theme="dark"] .post-content pre code.hljs,
 :root[data-theme="dark"] .post-content pre code:not(.hljs) {
   background: var(--code-block-bg);
@@ -941,6 +947,11 @@
     border-radius: 4px;
     font-size: 14px;
     font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+}
+
+.post-content strong code {
+    color: #1f2430;
+    background: rgba(31, 36, 48, 0.12);
 }
 
 /* 代码块 - 极简灰 */
