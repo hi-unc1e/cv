@@ -12,5 +12,5 @@ showtoc: false
 
 - [倾旋的博客](https://payloads.online/)
 - [中国白客联盟](https://chinabaiker.com/)
-- [CD's one more night](https://cdxiaodong.github.io/)
+- [CD's one more night](https://cdxiaodong.life/)
 - [0x401 Team](https://www.0x401.com/)

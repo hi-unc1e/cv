@@ -10,5 +10,5 @@ In no particular order.
 
 - [Payloads Online](https://payloads.online/)
 - [China BaiKe Union](https://chinabaiker.com/)
-- [CD's one more night](https://cdxiaodong.github.io/)
+- [CD's one more night](https://cdxiaodong.life/)
 - [0x401 Team](https://www.0x401.com/)
